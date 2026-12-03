@@ -1,3 +1,5 @@
+import { YEARS_EXPERIENCE } from "../data/portfolio";
+
 const pt = {
   header: {
     terminalTitle: "Modo terminal",
@@ -7,7 +9,7 @@ const pt = {
   hero: {
     tagline:
       "AI Architect & líder de engenharia — agentes LLM, RAG e produtos AI-native, sobre uma base full-stack sólida.",
-    meta: "// Campinas, São Paulo, Brasil · AI Manager em uma empresa dos EUA, remoto · 6+ anos entregando",
+    meta: `// Campinas, São Paulo, Brasil · AI Manager em uma empresa dos EUA, remoto · ${YEARS_EXPERIENCE}+ anos entregando`,
   },
 
   now: {
@@ -123,7 +125,7 @@ const pt = {
     intro:
       "Commandfolio v2.1 — este prompt é de verdade. Tab completa, ↑ repete, `help` revela.\nÚltimo login: de Campinas, São Paulo, Brasil",
     whoami:
-      "Erick Pacheco — AI architect & líder de engenharia.\n6+ anos construindo APIs, produtos web, mobile & IA. AI Manager na Softwrench (EUA), desenvolvedor líder e arquiteto do Softwrench AI. Também dei aula de TI por dois anos, então sei explicar as coisas direito.",
+      `Erick Pacheco — AI architect & líder de engenharia.\n${YEARS_EXPERIENCE}+ anos construindo APIs, produtos web, mobile & IA. AI Manager na Softwrench (EUA), desenvolvedor líder e arquiteto do Softwrench AI. Também dei aula de TI por dois anos, então sei explicar as coisas direito.`,
     aiStatus:
       "> cargo: AI manager @ softwrench — novos produtos & iniciativas\n> construindo: softwrench AI — dev líder & arquiteto\n> ferramentas: agentes LLM · RAG · MCP · claude agent SDK\n> também: plataforma de IA para palestrantes — 2º lugar, superviz hackathon 2.0",
     photoCaption: "rckmath.png — 600×600",
@@ -180,7 +182,7 @@ const pt = {
       status: "⏺ modelo: claude-fable-5 (simulado, extra bajulador)\n⏺ cwd: /home/rckmath/portfolio\n⏺ contexto: 3% usado · vibes: imaculadas\n⏺ conta: rckmath (plano Max da amizade)",
       cost: "custo total: US$ 0,00 — esta simulação roda em pura vibe e localStorage.",
       exit: "sessão encerrada. o verdadeiro eu mora em claude.ai/code — diga que o rckmath indicou.",
-      hire: "⏺ Read(resume.pdf)\n  ⎿ forte sinal de contratação detectado\n\nrevisei tudo: 6+ anos entregando, arquiteta produtos AI-native, liderou 6+ devs, deploys de 1h para 5min e bugs de 43% para 25%. minha recomendação? contrate antes que outro agente o faça.",
+      hire: `⏺ Read(resume.pdf)\n  ⎿ forte sinal de contratação detectado\n\nrevisei tudo: ${YEARS_EXPERIENCE}+ anos entregando, arquiteta produtos AI-native, liderou 6+ devs, deploys de 1h para 5min e bugs de 43% para 25%. minha recomendação? contrate antes que outro agente o faça.`,
       bug: "⏺ Grep(\"bug\", src/)\n  ⎿ 0 ocorrências\n\nnenhum bug encontrado neste portfólio. em produção, porém… pergunte a ele sobre a história dos 43% → 25%.",
       ai: "⏺ Read(~/now)\n  ⎿ 1 seção\n\nerick é AI Manager na Softwrench e o desenvolvedor líder e arquiteto do Softwrench AI. como IA, confirmo: ele nos trata muito bem.",
       fallback: [
@@ -195,7 +197,7 @@ const pt = {
     cmd: {
       help: "portfólio\n  about · career · git log · ai · projects · awards · edu · contact · resume\nterminal\n  neofetch · history · echo · date · uptime · ver · open <url> · lang <en|pt> · color <green|amber|cyan|white> · crt · clear · exit\ndiversão\n  claude · snake · matrix · cowsay <msg> · fortune · hack <host> · ping <host> · weather · coffee\n\n(alguns clássicos não estão listados. confie nos seus instintos.)",
       about:
-        "Erick Pacheco — AI architect & líder de engenharia.\n6+ anos entregando APIs, web, mobile & IA. AI Manager na Softwrench (EUA),\ndesenvolvedor líder e arquiteto do Softwrench AI.",
+        `Erick Pacheco — AI architect & líder de engenharia.\n${YEARS_EXPERIENCE}+ anos entregando APIs, web, mobile & IA. AI Manager na Softwrench (EUA),\ndesenvolvedor líder e arquiteto do Softwrench AI.`,
       career:
         "[2026→] AI manager           @ softwrench        dev líder & arquiteto do softwrench AI\n[2025 ] technical lead       @ softwrench        liderou 6+ devs · deploys 1h→5min · bugs 43%→25%\n[2021→] full-stack → sênior  @ softwrench        C#/.NET · angular · react native\n[2023 ] professor de TI      @ etec hortolândia  redes · shell · react native & mais\n[2020 ] dev back-end         @ mb labs           node · ts · aws\n[2019 ] monitor              @ puc-campinas      algoritmos & C",
       git: "* a1c0de5 (HEAD -> carreira) promote: technical lead → AI manager @ softwrench\n* f4a9e2c promote: sênior → technical lead\n* 8d3c7b1 promote: full-stack → engenheiro sênior\n* 2e9f6a4 feat: lecionar TI @ etec (side quest de 2 anos)\n* c7b2d90 feat: entrar na softwrench como engenheiro full-stack\n* 91d4c6e promote: estágio → júnior back-end @ mb labs (6 meses)\n* 03b7a2f feat: primeiro estágio @ mb labs\n* 0000001 initial commit — hello.c @ etec, 2016",
