@@ -14,7 +14,7 @@ const en = {
 
   now: {
     hint: "building with AI",
-    p1: "AI Manager at Softwrench, leading new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench with AI.",
+    p1: "AI Manager at Softwrench, leading new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench.",
     p2: "Also built: an internal multi-agent AI assistant (RAG, MCP) and an AI speaker platform that took 2nd place at the SuperViz Hackathon 2.0.",
   },
 
@@ -31,7 +31,7 @@ const en = {
             role: "AI Manager",
             period: "dec 2026 — now",
             description:
-              "Leading my own squad, new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench with AI.",
+              "Leading my own squad, new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench.",
           },
           {
             role: "Technical Lead",
