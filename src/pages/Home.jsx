@@ -16,9 +16,12 @@ const SKILLS = [
   "aws",
   "docker",
   "sql",
-  "ai",
+  "llms",
+  "ai-agents",
+  "rag",
+  "mcp",
 ];
-const NOW_TAGS = ["agents", "llm-apps", "ai"];
+const NOW_TAGS = ["ai-architecture", "multi-agent-systems", "agentic-workflows", "ai-native"];
 
 const mono = (fontSize, fontWeight = 400) => ({
   fontFamily: fonts.mono,
