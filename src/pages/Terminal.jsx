@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Box } from "@mui/material";
 import { useLanguage } from "../context/LanguageContext";
 import { fonts } from "../theme";
-import { PROJECTS, SOCIALS } from "../data/portfolio";
+import { PROJECTS, SOCIALS, CAREER_START } from "../data/portfolio";
 import en from "../translations/en";
 import pt from "../translations/pt";
 
@@ -601,7 +601,7 @@ const Terminal = ({ onExit }) => {
         o = new Date().toString();
         break;
       case "uptime": {
-        const years = ((Date.now() - new Date(2020, 7, 1).getTime()) / 3.156e10).toFixed(1);
+        const years = ((Date.now() - CAREER_START.getTime()) / 3.156e10).toFixed(1);
         o = fill(t("term.cmd.uptime"), { years });
         break;
       }
