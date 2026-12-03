@@ -15,29 +15,37 @@ const pt = {
   now: {
     hint: "construindo com IA",
     p1: "AI Manager na Softwrench, liderando novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench com IA.",
-    p2: "Também construí: um assistente de IA multiagente interno com RAG e MCP que ajudou o time a crescer 67% em 2026, e uma plataforma de IA para palestrantes que ficou em 2º lugar no SuperViz Hackathon 2.0.",
+    p2: "Também construí: um assistente de IA multiagente interno (RAG, MCP) e uma plataforma de IA para palestrantes que ficou em 2º lugar no SuperViz Hackathon 2.0.",
   },
 
   experience: {
     hint: "2019 — hoje",
     entries: [
       {
-        period: "dez 2026 — hoje",
+        period: "2021 — hoje",
         role: "AI Manager",
         company: "@ Softwrench",
         meta: "remoto · scottsdale, AZ",
-        subtitle: "AI architect · novos produtos & iniciativas",
-        description:
-          "Liderando meu próprio squad, além de novos produtos e iniciativas de IA na empresa. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench com IA.",
-      },
-      {
-        period: "2021 — nov 2026",
-        role: "Technical Lead",
-        company: "@ Softwrench",
-        meta: "remoto · scottsdale, AZ",
-        subtitle: "engenheiro full-stack → sênior → tech lead",
-        description:
-          "Liderei 6+ devs em um CMMS (software de gestão de manutenção) que cobre O&M e outras frentes em energia solar & renováveis e conduzi a transformação da empresa em AI-native: entregas 40% mais rápidas, deploys de 1h para 5min após redesenhar todo o CI/CD, taxa de bugs de 43% para 25% em 4 meses com quality gates de código e processos de desenvolvimento melhores que idealizei e implementei, e crescimento de 300% na carteira de clientes. Também construí nosso assistente de IA multiagente interno (Claude Agent SDK, RAG, MCP): ele apoia o onboarding e o alinhamento dos processos internos, ajudando o time a crescer 67% em 2026.",
+        steps: [
+          {
+            role: "AI Manager",
+            period: "dez 2026 — hoje",
+            description:
+              "Liderando meu próprio squad, novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench com IA.",
+          },
+          {
+            role: "Technical Lead",
+            period: "2025 — nov 2026",
+            description:
+              "Liderei 6+ devs em um CMMS que cobre O&M e outras frentes. Conduzi a virada para AI-native: entregas 40% mais rápidas, taxa de bugs de 43% para 25% e carteira de clientes 300% maior. Construí o assistente de IA interno que apoia o onboarding e ajudou o time a crescer 67%.",
+          },
+          {
+            role: "Engenheiro Full-stack → Sênior",
+            period: "2021 — 2025",
+            description:
+              "Web, mobile e APIs com C#/.NET, Angular e React Native.",
+          },
+        ],
       },
       {
         period: "2023 — 2025",
@@ -147,7 +155,7 @@ const pt = {
         year: "[2021→]",
         role: "full-stack → sênior",
         company: "@ softwrench",
-        note: "# C#/.NET · angular · react native · 400+ PRs",
+        note: "# C#/.NET · angular · react native",
       },
       {
         year: "[2023 ]",
@@ -182,7 +190,7 @@ const pt = {
       status: "⏺ modelo: claude-fable-5 (simulado, extra bajulador)\n⏺ cwd: /home/rckmath/portfolio\n⏺ contexto: 3% usado · vibes: imaculadas\n⏺ conta: rckmath (plano Max da amizade)",
       cost: "custo total: US$ 0,00 — esta simulação roda em pura vibe e localStorage.",
       exit: "sessão encerrada. o verdadeiro eu mora em claude.ai/code — diga que o rckmath indicou.",
-      hire: `⏺ Read(resume.pdf)\n  ⎿ forte sinal de contratação detectado\n\nrevisei tudo: ${YEARS_EXPERIENCE}+ anos entregando, arquiteta produtos AI-native, liderou 6+ devs, deploys de 1h para 5min e bugs de 43% para 25%. minha recomendação? contrate antes que outro agente o faça.`,
+      hire: `⏺ Read(resume.pdf)\n  ⎿ forte sinal de contratação detectado\n\nrevisei tudo: ${YEARS_EXPERIENCE}+ anos entregando, arquiteta produtos AI-native, liderou 6+ devs, entregas 40% mais rápidas e bugs de 43% para 25%. minha recomendação? contrate antes que outro agente o faça.`,
       bug: "⏺ Grep(\"bug\", src/)\n  ⎿ 0 ocorrências\n\nnenhum bug encontrado neste portfólio. em produção, porém… pergunte a ele sobre a história dos 43% → 25%.",
       ai: "⏺ Read(~/now)\n  ⎿ 1 seção\n\nerick é AI Manager na Softwrench e o desenvolvedor líder e arquiteto do Softwrench AI. como IA, confirmo: ele nos trata muito bem.",
       fallback: [
@@ -199,7 +207,7 @@ const pt = {
       about:
         `Erick Pacheco — AI architect & líder de engenharia.\n${YEARS_EXPERIENCE}+ anos entregando APIs, web, mobile & IA. AI Manager na Softwrench (EUA),\ndesenvolvedor líder e arquiteto do Softwrench AI.`,
       career:
-        "[2026→] AI manager           @ softwrench        dev líder & arquiteto do softwrench AI\n[2025 ] technical lead       @ softwrench        liderou 6+ devs · deploys 1h→5min · bugs 43%→25%\n[2021→] full-stack → sênior  @ softwrench        C#/.NET · angular · react native\n[2023 ] professor de TI      @ etec hortolândia  redes · shell · react native & mais\n[2020 ] dev back-end         @ mb labs           node · ts · aws\n[2019 ] monitor              @ puc-campinas      algoritmos & C",
+        "[2026→] AI manager           @ softwrench        dev líder & arquiteto do softwrench AI\n[2025 ] technical lead       @ softwrench        liderou 6+ devs · entregas 40% mais rápidas · clientes +300%\n[2021→] full-stack → sênior  @ softwrench        C#/.NET · angular · react native\n[2023 ] professor de TI      @ etec hortolândia  redes · shell · react native & mais\n[2020 ] dev back-end         @ mb labs           node · ts · aws\n[2019 ] monitor              @ puc-campinas      algoritmos & C",
       git: "* a1c0de5 (HEAD -> carreira) promote: technical lead → AI manager @ softwrench\n* f4a9e2c promote: sênior → technical lead\n* 8d3c7b1 promote: full-stack → engenheiro sênior\n* 2e9f6a4 feat: lecionar TI @ etec (side quest de 2 anos)\n* c7b2d90 feat: entrar na softwrench como engenheiro full-stack\n* 91d4c6e promote: estágio → júnior back-end @ mb labs (6 meses)\n* 03b7a2f feat: primeiro estágio @ mb labs\n* 0000001 initial commit — hello.c @ etec, 2016",
       ai: "> cargo: AI manager @ softwrench — novos produtos & iniciativas\n> construindo: softwrench AI — dev líder & arquiteto\n> ferramentas: agentes LLM · RAG · MCP · claude agent SDK\n> também: plataforma de IA para palestrantes — 2º lugar, superviz hackathon 2.0",
       projects:

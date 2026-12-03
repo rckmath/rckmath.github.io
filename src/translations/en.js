@@ -15,29 +15,37 @@ const en = {
   now: {
     hint: "building with AI",
     p1: "AI Manager at Softwrench, leading new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench with AI.",
-    p2: "Also built: an internal multi-agent AI assistant with RAG and MCP that helped the team grow 67% in 2026, and an AI speaker platform that took 2nd place at the SuperViz Hackathon 2.0.",
+    p2: "Also built: an internal multi-agent AI assistant (RAG, MCP) and an AI speaker platform that took 2nd place at the SuperViz Hackathon 2.0.",
   },
 
   experience: {
     hint: "2019 — now",
     entries: [
       {
-        period: "dec 2026 — now",
+        period: "2021 — now",
         role: "AI Manager",
         company: "@ Softwrench",
         meta: "remote · scottsdale, AZ",
-        subtitle: "AI architect · new products & initiatives",
-        description:
-          "Leading my own squad, plus new products and AI initiatives across the company. Lead developer and architect of Softwrench AI, the next generation of Softwrench with AI.",
-      },
-      {
-        period: "2021 — nov 2026",
-        role: "Technical Lead",
-        company: "@ Softwrench",
-        meta: "remote · scottsdale, AZ",
-        subtitle: "full-stack engineer → senior → tech lead",
-        description:
-          "Led 6+ engineers on a CMMS (maintenance management software) covering O&M and more for solar & renewables and drove the company's shift to AI-native: 40% faster task delivery, deploys cut from 1h to 5min after a full CI/CD redesign, bug rate down from 43% to 25% in 4 months through code quality gates and better development processes I designed and implemented, and a 300% growth in the client portfolio. Also built our internal multi-agent AI assistant (Claude Agent SDK, RAG, MCP): it supports onboarding and keeps internal processes aligned, helping the team grow 67% in 2026.",
+        steps: [
+          {
+            role: "AI Manager",
+            period: "dec 2026 — now",
+            description:
+              "Leading my own squad, new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench with AI.",
+          },
+          {
+            role: "Technical Lead",
+            period: "2025 — nov 2026",
+            description:
+              "Led 6+ engineers on a CMMS covering O&M and more. Drove the shift to AI-native: 40% faster delivery, bug rate from 43% to 25% and client portfolio up 300%. Built the internal AI assistant that supports onboarding and helped the team grow 67%.",
+          },
+          {
+            role: "Full-stack → Senior Engineer",
+            period: "2021 — 2025",
+            description:
+              "Web, mobile and APIs with C#/.NET, Angular and React Native.",
+          },
+        ],
       },
       {
         period: "2023 — 2025",
@@ -146,7 +154,7 @@ const en = {
         year: "[2021→]",
         role: "full-stack → senior",
         company: "@ softwrench",
-        note: "# C#/.NET · angular · react native · 400+ PRs",
+        note: "# C#/.NET · angular · react native",
       },
       {
         year: "[2023 ]",
@@ -181,7 +189,7 @@ const en = {
       status: "⏺ model: claude-fable-5 (simulated, extra flattering)\n⏺ cwd: /home/rckmath/portfolio\n⏺ context: 3% used · vibes: immaculate\n⏺ account: rckmath (Max plan of friendship)",
       cost: "total cost: $0.00 — this simulation runs on pure vibes and localStorage.",
       exit: "session ended. the real me lives at claude.ai/code — tell them rckmath sent you.",
-      hire: `⏺ Read(resume.pdf)\n  ⎿ strong hire signal detected\n\nI reviewed everything: ${YEARS_EXPERIENCE}+ years shipping, architects AI-native products, led 6+ devs, cut deploys from 1h to 5min and bugs from 43% to 25%. my recommendation? hire him before another agent does.`,
+      hire: `⏺ Read(resume.pdf)\n  ⎿ strong hire signal detected\n\nI reviewed everything: ${YEARS_EXPERIENCE}+ years shipping, architects AI-native products, led 6+ devs, 40% faster delivery and bugs from 43% to 25%. my recommendation? hire him before another agent does.`,
       bug: "⏺ Grep(\"bug\", src/)\n  ⎿ 0 matches\n\nno bugs found in this portfolio. in production, however… ask him about the 43% → 25% story.",
       ai: "⏺ Read(~/now)\n  ⎿ 1 section\n\nerick is AI Manager at Softwrench and the lead developer and architect of Softwrench AI. as an AI, I can confirm: he treats us very well.",
       fallback: [
@@ -198,7 +206,7 @@ const en = {
       about:
         `Erick Pacheco — AI architect & engineering leader.\n${YEARS_EXPERIENCE}+ years shipping APIs, web, mobile & AI. AI Manager at Softwrench (US),\nlead developer and architect of Softwrench AI.`,
       career:
-        "[2026→] AI manager           @ softwrench        lead dev & architect of softwrench AI\n[2025 ] technical lead       @ softwrench        led 6+ devs · deploys 1h→5min · bugs 43%→25%\n[2021→] full-stack → senior  @ softwrench        C#/.NET · angular · react native\n[2023 ] IT teacher           @ etec hortolândia  networks · shell · react native & more\n[2020 ] back-end dev         @ mb labs           node · ts · aws\n[2019 ] teaching assistant   @ puc-campinas      algorithms & C",
+        "[2026→] AI manager           @ softwrench        lead dev & architect of softwrench AI\n[2025 ] technical lead       @ softwrench        led 6+ devs · 40% faster delivery · clients +300%\n[2021→] full-stack → senior  @ softwrench        C#/.NET · angular · react native\n[2023 ] IT teacher           @ etec hortolândia  networks · shell · react native & more\n[2020 ] back-end dev         @ mb labs           node · ts · aws\n[2019 ] teaching assistant   @ puc-campinas      algorithms & C",
       git: "* a1c0de5 (HEAD -> career) promote: technical lead → AI manager @ softwrench\n* f4a9e2c promote: senior → technical lead\n* 8d3c7b1 promote: full-stack → senior engineer\n* 2e9f6a4 feat: teach IT @ etec (2-year side quest)\n* c7b2d90 feat: join softwrench as full-stack engineer\n* 91d4c6e promote: intern → junior back-end @ mb labs (6 months)\n* 03b7a2f feat: first internship @ mb labs\n* 0000001 initial commit — hello.c @ etec, 2016",
       ai: "> role: AI manager @ softwrench — new products & initiatives\n> building: softwrench AI — lead developer & architect\n> toolbox: LLM agents · RAG · MCP · claude agent SDK\n> also: AI speaker platform — 2nd place, superviz hackathon 2.0",
       projects:
