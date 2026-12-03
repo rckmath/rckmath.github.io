@@ -14,7 +14,7 @@ const pt = {
 
   now: {
     hint: "construindo com IA",
-    p1: "AI Manager na Softwrench, liderando novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench com IA.",
+    p1: "AI Manager na Softwrench, liderando novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench.",
     p2: "Também construí: um assistente de IA multiagente interno (RAG, MCP) e uma plataforma de IA para palestrantes que ficou em 2º lugar no SuperViz Hackathon 2.0.",
   },
 
@@ -31,7 +31,7 @@ const pt = {
             role: "AI Manager",
             period: "dez 2026 — hoje",
             description:
-              "Liderando meu próprio squad, novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench com IA.",
+              "Liderando meu próprio squad, novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench.",
           },
           {
             role: "Technical Lead",
