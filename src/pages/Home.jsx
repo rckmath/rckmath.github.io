@@ -166,6 +166,63 @@ const NowSection = ({ t }) => (
   </Box>
 );
 
+const RoleProgress = ({ steps }) => (
+  <Box sx={{ mt: 1.75, maxWidth: 640 }}>
+    {steps.map((step, i) => {
+      const isLast = i === steps.length - 1;
+      return (
+        <Box
+          key={step.period}
+          sx={{
+            position: "relative",
+            pl: 3,
+            pb: isLast ? 0 : 2.25,
+            "&::before": {
+              content: '""',
+              position: "absolute",
+              left: 0,
+              top: 7,
+              width: 9,
+              height: 9,
+              borderRadius: "50%",
+              boxSizing: "border-box",
+              border: "1px solid var(--accent)",
+              bgcolor: i === 0 ? "var(--accent)" : "var(--bg)",
+              zIndex: 1,
+            },
+            ...(!isLast && {
+              "&::after": {
+                content: '""',
+                position: "absolute",
+                left: 4,
+                top: 12,
+                bottom: -12,
+                width: "1px",
+                bgcolor: "var(--line)",
+              },
+            }),
+          }}
+        >
+          <Typography sx={{ ...mono(12.5), lineHeight: 1.8, color: "var(--ink)" }}>
+            {step.role}{" "}
+            <Box
+              component="span"
+              sx={{ color: "var(--faint)", whiteSpace: "nowrap" }}
+            >
+              · {step.period}
+            </Box>
+          </Typography>
+          <Typography
+            sx={{ mt: 0.25, fontSize: 14, lineHeight: 1.65, color: "var(--dim)" }}
+          >
+            {step.description}
+          </Typography>
+        </Box>
+      );
+    })}
+  </Box>
+);
+
 const ExperienceSection = ({ t }) => (
   <Box sx={{ px: { xs: 2.5, sm: 6 }, pb: 7 }}>
     <SectionHeader label="~/experience" hint={t("experience.hint")} />
@@ -211,17 +268,20 @@ const ExperienceSection = ({ t }) => (
                 {entry.subtitle}
               </Typography>
             )}
-            <Typography
-              sx={{
-                mt: entry.subtitle ? 0 : 0.75,
-                fontSize: 14,
-                lineHeight: 1.65,
-                color: "var(--dim)",
-                maxWidth: 640,
-              }}
-            >
-              {entry.description}
-            </Typography>
+            {entry.description && (
+              <Typography
+                sx={{
+                  mt: entry.subtitle ? 0 : 0.75,
+                  fontSize: 14,
+                  lineHeight: 1.65,
+                  color: "var(--dim)",
+                  maxWidth: 640,
+                }}
+              >
+                {entry.description}
+              </Typography>
+            )}
+            {entry.steps && <RoleProgress steps={entry.steps} />}
           </Box>
         </Box>
       ))}
