@@ -35,7 +35,7 @@ const en = {
         meta: "remote · scottsdale, AZ",
         subtitle: "full-stack engineer → senior → tech lead",
         description:
-          "Led 6+ engineers on an O&M platform for solar & renewables and drove the company's shift to AI-native: 40% faster task delivery, deploys cut from 1h to 5min after a full CI/CD redesign, bug rate down from 43% to 25% in 4 months through code quality gates and better development processes I designed and implemented, and a 300% growth in the client portfolio. Also built our internal multi-agent AI assistant (Claude Agent SDK, RAG, MCP): it supports onboarding and keeps internal processes aligned, helping the team grow 67% in 2026.",
+          "Led 6+ engineers on a CMMS (maintenance management software) covering O&M and more for solar & renewables and drove the company's shift to AI-native: 40% faster task delivery, deploys cut from 1h to 5min after a full CI/CD redesign, bug rate down from 43% to 25% in 4 months through code quality gates and better development processes I designed and implemented, and a 300% growth in the client portfolio. Also built our internal multi-agent AI assistant (Claude Agent SDK, RAG, MCP): it supports onboarding and keeps internal processes aligned, helping the team grow 67% in 2026.",
       },
       {
         period: "2023 — 2025",
@@ -138,7 +138,7 @@ const en = {
         year: "[2025 ]",
         role: "technical lead",
         company: "@ softwrench",
-        note: "# led 6+ devs on a solar O&M platform",
+        note: "# led 6+ devs on a CMMS for O&M and more",
       },
       {
         year: "[2021→]",
