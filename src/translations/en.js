@@ -37,7 +37,7 @@ const en = {
             role: "Technical Lead",
             period: "2025 — nov 2026",
             description:
-              "Led 6+ engineers on a CMMS covering O&M and more. Drove the shift to AI-native: 40% faster delivery, bug rate from 43% to 25% and client portfolio up 300%. Built the internal AI assistant that supports onboarding and helped the team grow 67%.",
+              "Led 6+ engineers on a CMMS covering O&M and more. Drove the shift to AI-native: 40% faster delivery, bug rate from 43% to 25% and client portfolio up 300%. Built the internal AI assistant that supports onboarding and helped headcount grow 67% across all squads.",
           },
           {
             role: "Full-stack → Senior Engineer",
