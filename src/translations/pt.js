@@ -37,7 +37,7 @@ const pt = {
             role: "Technical Lead",
             period: "2025 — nov 2026",
             description:
-              "Liderei 6+ devs em um CMMS que cobre O&M e outras frentes. Conduzi a virada para AI-native: entregas 40% mais rápidas, taxa de bugs de 43% para 25% e carteira de clientes 300% maior. Construí o assistente de IA interno que apoia o onboarding e ajudou o time a crescer 67%.",
+              "Liderei 6+ devs em um CMMS que cobre O&M e outras frentes. Conduzi a virada para AI-native: entregas 40% mais rápidas, taxa de bugs de 43% para 25% e carteira de clientes 300% maior. Construí o assistente de IA interno que apoia o onboarding e ajudou a aumentar em 67% o número de pessoas, somando todos os squads.",
           },
           {
             role: "Engenheiro Full-stack → Sênior",
