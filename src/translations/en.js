@@ -26,7 +26,7 @@ const en = {
         meta: "remote · scottsdale, AZ",
         subtitle: "AI architect · new products & initiatives",
         description:
-          "Leading new AI products and initiatives across the company. Lead developer and architect of Softwrench AI, the next generation of Softwrench with AI.",
+          "Leading my own squad, plus new products and AI initiatives across the company. Lead developer and architect of Softwrench AI, the next generation of Softwrench with AI.",
       },
       {
         period: "2021 — nov 2026",
