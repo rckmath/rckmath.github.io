@@ -14,7 +14,7 @@ const en = {
 
   now: {
     hint: "building with AI",
-    p1: "AI Manager at Softwrench, leading new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench.",
+    p1: "AI Manager at Softwrench, leading new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench. Next up: becoming an experienced Forward Deployed Engineer.",
     p2: "Also built: an internal multi-agent AI assistant (RAG, MCP) and an AI speaker platform that took 2nd place at the SuperViz Hackathon 2.0.",
   },
 
@@ -204,7 +204,7 @@ const en = {
     cmd: {
       help: "portfolio\n  about · career · git log · ai · projects · awards · edu · contact · resume\nterminal\n  neofetch · history · echo · date · uptime · ver · open <url> · lang <en|pt> · color <green|amber|cyan|white> · crt · clear · exit\nfun\n  claude · snake · matrix · cowsay <msg> · fortune · hack <host> · ping <host> · weather · coffee\n\n(a few classics are unlisted. trust your instincts.)",
       about:
-        `Erick Pacheco — AI architect & engineering leader.\n${YEARS_EXPERIENCE}+ years shipping APIs, web, mobile & AI. AI Manager at Softwrench (US),\nlead developer and architect of Softwrench AI.`,
+        `Erick Pacheco — AI architect & engineering leader.\n${YEARS_EXPERIENCE}+ years shipping APIs, web, mobile & AI. AI Manager at Softwrench (US),\nlead developer and architect of Softwrench AI.\nNext up: experienced Forward Deployed Engineer.`,
       career:
         "[2026→] AI manager           @ softwrench        lead dev & architect of softwrench AI\n[2025 ] technical lead       @ softwrench        led 6+ devs · 40% faster delivery · clients +300%\n[2021→] full-stack → senior  @ softwrench        C#/.NET · angular · react native\n[2023 ] IT teacher           @ etec hortolândia  networks · shell · react native & more\n[2020 ] back-end dev         @ mb labs           node · ts · aws\n[2019 ] teaching assistant   @ puc-campinas      algorithms & C",
       git: "* a1c0de5 (HEAD -> career) promote: technical lead → AI manager @ softwrench\n* f4a9e2c promote: senior → technical lead\n* 8d3c7b1 promote: full-stack → senior engineer\n* 2e9f6a4 feat: teach IT @ etec (2-year side quest)\n* c7b2d90 feat: join softwrench as full-stack engineer\n* 91d4c6e promote: intern → junior back-end @ mb labs (6 months)\n* 03b7a2f feat: first internship @ mb labs\n* 0000001 initial commit — hello.c @ etec, 2016",
@@ -213,7 +213,8 @@ const en = {
         "imma-deploy/  should you deploy today? a macOS menu bar app with the answer\niron-rifas/   raffle management platform — gerenciador.ironrifas.com",
       ls: "projects/   career.log   awards.txt   education.txt",
       lsLa: "drwxr-xr-x  rckmath  projects/\n-rw-r--r--  rckmath  career.log\n-rw-r--r--  rckmath  awards.txt\n-rw-r--r--  rckmath  education.txt\n-rw-r--r--  rckmath  .plan\n-r--------  rckmath  .secrets        # nice try",
-      catPlan: "1. ship AI products\n2. teach someone something\n3. repeat",
+      catPlan:
+        "1. ship AI products\n2. become a seasoned forward deployed engineer\n3. teach someone something\n4. repeat",
       catSecrets:
         "cat: .secrets: permission denied (some things stay off the internet)",
       catCareer: "use `career` — same file, nicer formatting.",
