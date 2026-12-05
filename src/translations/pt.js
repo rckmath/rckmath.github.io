@@ -14,7 +14,7 @@ const pt = {
 
   now: {
     hint: "construindo com IA",
-    p1: "AI Manager na Softwrench, liderando novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench.",
+    p1: "AI Manager na Softwrench, liderando novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench. Próximo passo: virar um Forward Deployed Engineer experiente.",
     p2: "Também construí: um assistente de IA multiagente interno (RAG, MCP) e uma plataforma de IA para palestrantes que ficou em 2º lugar no SuperViz Hackathon 2.0.",
   },
 
@@ -205,7 +205,7 @@ const pt = {
     cmd: {
       help: "portfólio\n  about · career · git log · ai · projects · awards · edu · contact · resume\nterminal\n  neofetch · history · echo · date · uptime · ver · open <url> · lang <en|pt> · color <green|amber|cyan|white> · crt · clear · exit\ndiversão\n  claude · snake · matrix · cowsay <msg> · fortune · hack <host> · ping <host> · weather · coffee\n\n(alguns clássicos não estão listados. confie nos seus instintos.)",
       about:
-        `Erick Pacheco — AI architect & líder de engenharia.\n${YEARS_EXPERIENCE}+ anos entregando APIs, web, mobile & IA. AI Manager na Softwrench (EUA),\ndesenvolvedor líder e arquiteto do Softwrench AI.`,
+        `Erick Pacheco — AI architect & líder de engenharia.\n${YEARS_EXPERIENCE}+ anos entregando APIs, web, mobile & IA. AI Manager na Softwrench (EUA),\ndesenvolvedor líder e arquiteto do Softwrench AI.\nPróximo passo: Forward Deployed Engineer experiente.`,
       career:
         "[2026→] AI manager           @ softwrench        dev líder & arquiteto do softwrench AI\n[2025 ] technical lead       @ softwrench        liderou 6+ devs · entregas 40% mais rápidas · clientes +300%\n[2021→] full-stack → sênior  @ softwrench        C#/.NET · angular · react native\n[2023 ] professor de TI      @ etec hortolândia  redes · shell · react native & mais\n[2020 ] dev back-end         @ mb labs           node · ts · aws\n[2019 ] monitor              @ puc-campinas      algoritmos & C",
       git: "* a1c0de5 (HEAD -> carreira) promote: technical lead → AI manager @ softwrench\n* f4a9e2c promote: sênior → technical lead\n* 8d3c7b1 promote: full-stack → engenheiro sênior\n* 2e9f6a4 feat: lecionar TI @ etec (side quest de 2 anos)\n* c7b2d90 feat: entrar na softwrench como engenheiro full-stack\n* 91d4c6e promote: estágio → júnior back-end @ mb labs (6 meses)\n* 03b7a2f feat: primeiro estágio @ mb labs\n* 0000001 initial commit — hello.c @ etec, 2016",
@@ -215,7 +215,7 @@ const pt = {
       ls: "projects/   career.log   awards.txt   education.txt",
       lsLa: "drwxr-xr-x  rckmath  projects/\n-rw-r--r--  rckmath  career.log\n-rw-r--r--  rckmath  awards.txt\n-rw-r--r--  rckmath  education.txt\n-rw-r--r--  rckmath  .plan\n-r--------  rckmath  .secrets        # boa tentativa",
       catPlan:
-        "1. lançar produtos com IA\n2. ensinar algo a alguém\n3. repetir",
+        "1. lançar produtos com IA\n2. virar um forward deployed engineer experiente\n3. ensinar algo a alguém\n4. repetir",
       catSecrets:
         "cat: .secrets: permissão negada (algumas coisas ficam fora da internet)",
       catCareer: "use `career` — mesmo arquivo, formatação mais bonita.",
