@@ -14,7 +14,7 @@ const pt = {
 
   now: {
     hint: "construindo com IA",
-    p1: "AI Manager na Softwrench, liderando novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench. Próximo passo: virar um Forward Deployed Engineer experiente.",
+    p1: "AI Manager na Softwrench, liderando novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench: uma reescrita completa do software da empresa que liderei e desenvolvi em 3 meses com orquestração intensiva de agentes de IA. Próximo passo: virar um Forward Deployed Engineer experiente.",
     p2: "Também construí: um assistente de IA multiagente interno (RAG, MCP) e uma plataforma de IA para palestrantes que ficou em 2º lugar no SuperViz Hackathon 2.0.",
   },
 
@@ -31,7 +31,7 @@ const pt = {
             role: "AI Manager",
             period: "dez 2026 — hoje",
             description:
-              "Liderando meu próprio squad, novos produtos e iniciativas de IA. Desenvolvedor líder e arquiteto do Softwrench AI, a próxima geração do Softwrench.",
+              "Liderando meu próprio squad, novos produtos e iniciativas de IA. Liderei e desenvolvi a reescrita completa do software da empresa em 3 meses com orquestração intensiva de agentes de IA: o Softwrench AI, a próxima geração do Softwrench, do qual sou desenvolvedor líder e arquiteto.",
           },
           {
             role: "Technical Lead",
@@ -207,7 +207,7 @@ const pt = {
       about:
         `Erick Pacheco — AI architect & líder de engenharia.\n${YEARS_EXPERIENCE}+ anos entregando APIs, web, mobile & IA. AI Manager na Softwrench (EUA),\ndesenvolvedor líder e arquiteto do Softwrench AI.\nPróximo passo: Forward Deployed Engineer experiente.`,
       career:
-        "[2026→] AI manager           @ softwrench        dev líder & arquiteto do softwrench AI\n[2025 ] technical lead       @ softwrench        liderou 6+ devs · entregas 70% mais rápidas · clientes +300%\n[2021→] full-stack → sênior  @ softwrench        C#/.NET · angular · react native\n[2023 ] professor de TI      @ etec hortolândia  redes · shell · react native & mais\n[2020 ] dev back-end         @ mb labs           node · ts · aws\n[2019 ] monitor              @ puc-campinas      algoritmos & C",
+        "[2026→] AI manager           @ softwrench        dev líder & arquiteto do softwrench AI · reescrita completa em 3 meses\n[2025 ] technical lead       @ softwrench        liderou 6+ devs · entregas 70% mais rápidas · clientes +300%\n[2021→] full-stack → sênior  @ softwrench        C#/.NET · angular · react native\n[2023 ] professor de TI      @ etec hortolândia  redes · shell · react native & mais\n[2020 ] dev back-end         @ mb labs           node · ts · aws\n[2019 ] monitor              @ puc-campinas      algoritmos & C",
       git: "* a1c0de5 (HEAD -> carreira) promote: technical lead → AI manager @ softwrench\n* f4a9e2c promote: sênior → technical lead\n* 8d3c7b1 promote: full-stack → engenheiro sênior\n* 2e9f6a4 feat: lecionar TI @ etec (side quest de 2 anos)\n* c7b2d90 feat: entrar na softwrench como engenheiro full-stack\n* 91d4c6e promote: estágio → júnior back-end @ mb labs (6 meses)\n* 03b7a2f feat: primeiro estágio @ mb labs\n* 0000001 initial commit — hello.c @ etec, 2016",
       ai: "> cargo: AI manager @ softwrench — novos produtos & iniciativas\n> construindo: softwrench AI — dev líder & arquiteto\n> ferramentas: agentes LLM · RAG · MCP · claude agent SDK\n> também: plataforma de IA para palestrantes — 2º lugar, superviz hackathon 2.0",
       projects:
