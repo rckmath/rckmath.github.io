@@ -43,7 +43,7 @@ const en = {
             role: "Full-stack → Senior Engineer",
             period: "2021 — 2025",
             description:
-              "Web, mobile and APIs with C#/.NET, Angular and React Native.",
+              "Web, mobile and APIs with C#/.NET, Angular and React Native. Employed through AMLabs until Mar 2025.",
           },
         ],
       },
