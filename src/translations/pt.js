@@ -37,7 +37,7 @@ const pt = {
             role: "Technical Lead",
             period: "2025 — nov 2026",
             description:
-              "Liderei 6+ devs em um CMMS que cobre O&M e outras frentes. Conduzi a virada para AI-native: entregas 40% mais rápidas, taxa de bugs de 43% para 25% e carteira de clientes 300% maior. Construí o assistente de IA interno que apoia o onboarding e ajudou a aumentar em 67% o número de pessoas, somando todos os squads.",
+              "Liderei 6+ devs em um CMMS que cobre O&M e outras frentes. Conduzi a virada para AI-native: entregas 70% mais rápidas, taxa de bugs de 44% para 23% e carteira de clientes 300% maior. Construí o assistente de IA interno que apoia o onboarding e ajudou a aumentar em 67% o número de pessoas, somando todos os squads.",
           },
           {
             role: "Engenheiro Full-stack → Sênior",
@@ -190,8 +190,8 @@ const pt = {
       status: "⏺ modelo: claude-fable-5 (simulado, extra bajulador)\n⏺ cwd: /home/rckmath/portfolio\n⏺ contexto: 3% usado · vibes: imaculadas\n⏺ conta: rckmath (plano Max da amizade)",
       cost: "custo total: US$ 0,00 — esta simulação roda em pura vibe e localStorage.",
       exit: "sessão encerrada. o verdadeiro eu mora em claude.ai/code — diga que o rckmath indicou.",
-      hire: `⏺ Read(resume.pdf)\n  ⎿ forte sinal de contratação detectado\n\nrevisei tudo: ${YEARS_EXPERIENCE}+ anos entregando, arquiteta produtos AI-native, liderou 6+ devs, entregas 40% mais rápidas e bugs de 43% para 25%. minha recomendação? contrate antes que outro agente o faça.`,
-      bug: "⏺ Grep(\"bug\", src/)\n  ⎿ 0 ocorrências\n\nnenhum bug encontrado neste portfólio. em produção, porém… pergunte a ele sobre a história dos 43% → 25%.",
+      hire: `⏺ Read(resume.pdf)\n  ⎿ forte sinal de contratação detectado\n\nrevisei tudo: ${YEARS_EXPERIENCE}+ anos entregando, arquiteta produtos AI-native, liderou 6+ devs, entregas 70% mais rápidas e bugs de 44% para 23%. minha recomendação? contrate antes que outro agente o faça.`,
+      bug: "⏺ Grep(\"bug\", src/)\n  ⎿ 0 ocorrências\n\nnenhum bug encontrado neste portfólio. em produção, porém… pergunte a ele sobre a história dos 44% → 23%.",
       ai: "⏺ Read(~/now)\n  ⎿ 1 seção\n\nerick é AI Manager na Softwrench e o desenvolvedor líder e arquiteto do Softwrench AI. como IA, confirmo: ele nos trata muito bem.",
       fallback: [
         "⏺ Read(career.log)\n  ⎿ 6 registros · só green flags\n\nboa pergunta. resposta curta: o erick provavelmente consegue construir isso. resposta longa: ele também vai escrever a documentação.",
@@ -207,7 +207,7 @@ const pt = {
       about:
         `Erick Pacheco — AI architect & líder de engenharia.\n${YEARS_EXPERIENCE}+ anos entregando APIs, web, mobile & IA. AI Manager na Softwrench (EUA),\ndesenvolvedor líder e arquiteto do Softwrench AI.\nPróximo passo: Forward Deployed Engineer experiente.`,
       career:
-        "[2026→] AI manager           @ softwrench        dev líder & arquiteto do softwrench AI\n[2025 ] technical lead       @ softwrench        liderou 6+ devs · entregas 40% mais rápidas · clientes +300%\n[2021→] full-stack → sênior  @ softwrench        C#/.NET · angular · react native\n[2023 ] professor de TI      @ etec hortolândia  redes · shell · react native & mais\n[2020 ] dev back-end         @ mb labs           node · ts · aws\n[2019 ] monitor              @ puc-campinas      algoritmos & C",
+        "[2026→] AI manager           @ softwrench        dev líder & arquiteto do softwrench AI\n[2025 ] technical lead       @ softwrench        liderou 6+ devs · entregas 70% mais rápidas · clientes +300%\n[2021→] full-stack → sênior  @ softwrench        C#/.NET · angular · react native\n[2023 ] professor de TI      @ etec hortolândia  redes · shell · react native & mais\n[2020 ] dev back-end         @ mb labs           node · ts · aws\n[2019 ] monitor              @ puc-campinas      algoritmos & C",
       git: "* a1c0de5 (HEAD -> carreira) promote: technical lead → AI manager @ softwrench\n* f4a9e2c promote: sênior → technical lead\n* 8d3c7b1 promote: full-stack → engenheiro sênior\n* 2e9f6a4 feat: lecionar TI @ etec (side quest de 2 anos)\n* c7b2d90 feat: entrar na softwrench como engenheiro full-stack\n* 91d4c6e promote: estágio → júnior back-end @ mb labs (6 meses)\n* 03b7a2f feat: primeiro estágio @ mb labs\n* 0000001 initial commit — hello.c @ etec, 2016",
       ai: "> cargo: AI manager @ softwrench — novos produtos & iniciativas\n> construindo: softwrench AI — dev líder & arquiteto\n> ferramentas: agentes LLM · RAG · MCP · claude agent SDK\n> também: plataforma de IA para palestrantes — 2º lugar, superviz hackathon 2.0",
       projects:
@@ -247,7 +247,7 @@ const pt = {
         "existem dois tipos de engenheiros: os que testam em prod e os mentirosos.",
       ],
       cowsayDefault: "muu. contrate o rckmath.",
-      coffee: "passando café… pronto. produtividade +40%.",
+      coffee: "passando café… pronto. produtividade +70%.",
       crtOn: "modo CRT ligado — bem-vindo de volta a 1987.",
       crtOff: "modo CRT desligado — de volta para o futuro.",
       colorSet: "fósforo definido para {color}.",
