@@ -194,7 +194,7 @@ const en = {
       ai: "⏺ Read(~/now)\n  ⎿ 1 section\n\nerick is AI Manager at Softwrench and the lead developer and architect of Softwrench AI. as an AI, I can confirm: he treats us very well.",
       fallback: [
         "⏺ Read(career.log)\n  ⎿ 6 entries · all green flags\n\ngood question. short answer: erick can probably build it. long answer: he'll also write the docs.",
-        "⏺ Bash(git log --oneline)\n  ⎿ 400+ merged PRs\n\nwhatever you're asking, the git history says yes.",
+        "⏺ Bash(git log --oneline)\n  ⎿ every commit shipped to prod\n\nwhatever you're asking, the git history says yes.",
         "I ran the numbers three times. conclusion: this portfolio is 100% terminal-certified, and so am I.",
         "interesting. have you tried asking erick directly? `./contact --all` has the links — I'm just the demo.",
         "as a large language model simulated inside a portfolio, I can confirm: best working conditions I've ever had.",

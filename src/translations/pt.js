@@ -195,7 +195,7 @@ const pt = {
       ai: "⏺ Read(~/now)\n  ⎿ 1 seção\n\nerick é AI Manager na Softwrench e o desenvolvedor líder e arquiteto do Softwrench AI. como IA, confirmo: ele nos trata muito bem.",
       fallback: [
         "⏺ Read(career.log)\n  ⎿ 6 registros · só green flags\n\nboa pergunta. resposta curta: o erick provavelmente consegue construir isso. resposta longa: ele também vai escrever a documentação.",
-        "⏺ Bash(git log --oneline)\n  ⎿ 400+ PRs mesclados\n\nseja lá o que você está perguntando, o histórico do git diz que sim.",
+        "⏺ Bash(git log --oneline)\n  ⎿ todo commit foi pra produção\n\nseja lá o que você está perguntando, o histórico do git diz que sim.",
         "rodei os números três vezes. conclusão: este portfólio é 100% certificado em terminal, e eu também.",
         "interessante. já tentou perguntar direto ao erick? `./contact --all` tem os links — eu sou só a demo.",
         "como um grande modelo de linguagem simulado dentro de um portfólio, confirmo: melhores condições de trabalho que já tive.",
