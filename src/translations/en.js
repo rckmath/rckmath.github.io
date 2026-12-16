@@ -14,7 +14,7 @@ const en = {
 
   now: {
     hint: "building with AI",
-    p1: "AI Manager at Softwrench, leading new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench. Next up: becoming an experienced Forward Deployed Engineer.",
+    p1: "AI Manager at Softwrench, leading new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench: a complete rewrite of the company's software that I led and built in 3 months through heavy orchestration of AI agents. Next up: becoming an experienced Forward Deployed Engineer.",
     p2: "Also built: an internal multi-agent AI assistant (RAG, MCP) and an AI speaker platform that took 2nd place at the SuperViz Hackathon 2.0.",
   },
 
@@ -31,19 +31,19 @@ const en = {
             role: "AI Manager",
             period: "dec 2026 — now",
             description:
-              "Leading my own squad, new products and AI initiatives. Lead developer and architect of Softwrench AI, the next generation of Softwrench.",
+              "Leading my own squad, new products and AI initiatives. Led and built a complete rewrite of the company's software in 3 months through heavy orchestration of AI agents: Softwrench AI, the next generation of Softwrench, where I'm lead developer and architect.",
           },
           {
             role: "Technical Lead",
             period: "2025 — nov 2026",
             description:
-              "Led 6+ engineers on a CMMS covering O&M and more. Drove the shift to AI-native: 40% faster delivery, bug rate from 43% to 25% and client portfolio up 300%. Built the internal AI assistant that supports onboarding and helped headcount grow 67% across all squads.",
+              "Led 6+ engineers on a CMMS covering O&M and more. Drove the shift to AI-native: 70% faster delivery, bug rate from 44% to 23% and client portfolio up 300%. Built the internal AI assistant that supports onboarding and helped headcount grow 67% across all squads.",
           },
           {
             role: "Full-stack → Senior Engineer",
             period: "2021 — 2025",
             description:
-              "Web, mobile and APIs with C#/.NET, Angular and React Native.",
+              "Web, mobile and APIs with C#/.NET, Angular and React Native. Employed through AMLabs until Mar 2025.",
           },
         ],
       },
@@ -189,12 +189,12 @@ const en = {
       status: "⏺ model: claude-fable-5 (simulated, extra flattering)\n⏺ cwd: /home/rckmath/portfolio\n⏺ context: 3% used · vibes: immaculate\n⏺ account: rckmath (Max plan of friendship)",
       cost: "total cost: $0.00 — this simulation runs on pure vibes and localStorage.",
       exit: "session ended. the real me lives at claude.ai/code — tell them rckmath sent you.",
-      hire: `⏺ Read(resume.pdf)\n  ⎿ strong hire signal detected\n\nI reviewed everything: ${YEARS_EXPERIENCE}+ years shipping, architects AI-native products, led 6+ devs, 40% faster delivery and bugs from 43% to 25%. my recommendation? hire him before another agent does.`,
-      bug: "⏺ Grep(\"bug\", src/)\n  ⎿ 0 matches\n\nno bugs found in this portfolio. in production, however… ask him about the 43% → 25% story.",
+      hire: `⏺ Read(resume.pdf)\n  ⎿ strong hire signal detected\n\nI reviewed everything: ${YEARS_EXPERIENCE}+ years shipping, architects AI-native products, led 6+ devs, 70% faster delivery and bugs from 44% to 23%. my recommendation? hire him before another agent does.`,
+      bug: "⏺ Grep(\"bug\", src/)\n  ⎿ 0 matches\n\nno bugs found in this portfolio. in production, however… ask him about the 44% → 23% story.",
       ai: "⏺ Read(~/now)\n  ⎿ 1 section\n\nerick is AI Manager at Softwrench and the lead developer and architect of Softwrench AI. as an AI, I can confirm: he treats us very well.",
       fallback: [
         "⏺ Read(career.log)\n  ⎿ 6 entries · all green flags\n\ngood question. short answer: erick can probably build it. long answer: he'll also write the docs.",
-        "⏺ Bash(git log --oneline)\n  ⎿ 400+ merged PRs\n\nwhatever you're asking, the git history says yes.",
+        "⏺ Bash(git log --oneline)\n  ⎿ every commit shipped to prod\n\nwhatever you're asking, the git history says yes.",
         "I ran the numbers three times. conclusion: this portfolio is 100% terminal-certified, and so am I.",
         "interesting. have you tried asking erick directly? `./contact --all` has the links — I'm just the demo.",
         "as a large language model simulated inside a portfolio, I can confirm: best working conditions I've ever had.",
@@ -206,7 +206,7 @@ const en = {
       about:
         `Erick Pacheco — AI architect & engineering leader.\n${YEARS_EXPERIENCE}+ years shipping APIs, web, mobile & AI. AI Manager at Softwrench (US),\nlead developer and architect of Softwrench AI.\nNext up: experienced Forward Deployed Engineer.`,
       career:
-        "[2026→] AI manager           @ softwrench        lead dev & architect of softwrench AI\n[2025 ] technical lead       @ softwrench        led 6+ devs · 40% faster delivery · clients +300%\n[2021→] full-stack → senior  @ softwrench        C#/.NET · angular · react native\n[2023 ] IT teacher           @ etec hortolândia  networks · shell · react native & more\n[2020 ] back-end dev         @ mb labs           node · ts · aws\n[2019 ] teaching assistant   @ puc-campinas      algorithms & C",
+        "[2026→] AI manager           @ softwrench        lead dev & architect of softwrench AI · full rewrite in 3 months\n[2025 ] technical lead       @ softwrench        led 6+ devs · 70% faster delivery · clients +300%\n[2021→] full-stack → senior  @ softwrench        C#/.NET · angular · react native\n[2023 ] IT teacher           @ etec hortolândia  networks · shell · react native & more\n[2020 ] back-end dev         @ mb labs           node · ts · aws\n[2019 ] teaching assistant   @ puc-campinas      algorithms & C",
       git: "* a1c0de5 (HEAD -> career) promote: technical lead → AI manager @ softwrench\n* f4a9e2c promote: senior → technical lead\n* 8d3c7b1 promote: full-stack → senior engineer\n* 2e9f6a4 feat: teach IT @ etec (2-year side quest)\n* c7b2d90 feat: join softwrench as full-stack engineer\n* 91d4c6e promote: intern → junior back-end @ mb labs (6 months)\n* 03b7a2f feat: first internship @ mb labs\n* 0000001 initial commit — hello.c @ etec, 2016",
       ai: "> role: AI manager @ softwrench — new products & initiatives\n> building: softwrench AI — lead developer & architect\n> toolbox: LLM agents · RAG · MCP · claude agent SDK\n> also: AI speaker platform — 2nd place, superviz hackathon 2.0",
       projects:
@@ -246,7 +246,7 @@ const en = {
         "there are two kinds of engineers: those who test in prod, and liars.",
       ],
       cowsayDefault: "moo. hire rckmath.",
-      coffee: "brewing… done. productivity +40%.",
+      coffee: "brewing… done. productivity +70%.",
       crtOn: "CRT mode on — welcome back to 1987.",
       crtOff: "CRT mode off — back to the future.",
       colorSet: "phosphor set to {color}.",
